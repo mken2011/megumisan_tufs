@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>めぐみさん｜受験勉強計画</title>
+<style>
+:root{
+  --ink:#172033; --muted:#64748b; --line:#e2e8f0; --paper:#f6f8fb;
+  --navy:#17324d; --blue:#2563eb; --teal:#0f766e; --amber:#b45309;
+  --blue-bg:#eff6ff; --teal-bg:#ecfdf5; --amber-bg:#fffbeb; --white:#fff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;line-height:1.7}
+.wrap{max-width:1050px;margin:0 auto;padding:34px 22px 60px}
+.hero{background:linear-gradient(135deg,#17324d,#244d68);color:#fff;border-radius:22px;padding:30px 32px;margin-bottom:22px}
+.eyebrow{font-size:12px;letter-spacing:.14em;opacity:.8;font-weight:700}
+h1{font-size:clamp(25px,4vw,36px);line-height:1.3;margin:8px 0 12px}
+.hero p{margin:0;color:#e2edf5;max-width:760px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.pill{font-size:12px;border:1px solid #ffffff55;border-radius:999px;padding:5px 11px;color:#f8fafc}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:21px;box-shadow:0 4px 16px #0f172a08}
+.span-12{grid-column:span 12}.span-8{grid-column:span 8}.span-6{grid-column:span 6}.span-4{grid-column:span 4}
+h2{font-size:19px;margin:0 0 13px;color:var(--navy)}
+h3{font-size:15px;margin:0 0 8px}
+p{margin:7px 0}
+.muted{color:var(--muted);font-size:13px}
+.callout{padding:13px 15px;border-radius:12px;background:var(--blue-bg);border-left:4px solid var(--blue);margin-top:12px}
+.callout.teal{background:var(--teal-bg);border-left-color:var(--teal)}
+.callout.amber{background:var(--amber-bg);border-left-color:#d97706}
+.subject{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.subject .tag{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;background:#eaf0f6;color:var(--navy)}
+.task{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #edf1f5}
+.task:last-child{border-bottom:0}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--blue);margin-top:8px;flex:0 0 8px}
+.task strong{display:block;font-size:14px}
+.task small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+ul{margin:8px 0 0;padding-left:1.2em}
+li{margin:5px 0}
+.timeline{display:grid;grid-template-columns:100px 1fr;gap:0}
+.time{font-size:13px;font-weight:700;color:var(--navy);padding:12px 10px 12px 0;border-bottom:1px solid var(--line)}
+.detail{padding:12px 0;border-bottom:1px solid var(--line)}
+.detail strong{font-size:14px}
+.checklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.check{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;font-size:13px}
+.check b{display:block;margin-bottom:3px}
+.footer{font-size:12px;color:var(--muted);text-align:center;margin-top:22px}
+@media(max-width:760px){
+ .wrap{padding:18px 13px 40px}.hero{padding:23px 20px}
+ .span-8,.span-6,.span-4{grid-column:span 12}
+ .checklist{grid-template-columns:1fr}
+ .timeline{grid-template-columns:82px 1fr}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <div class="eyebrow">STUDY PLAN / EXAM PREPARATION</div>
+    <h1>めぐみさんの受験勉強計画</h1>
+    <p>今できている学習習慣を維持しながら、過去問で現在地を確認し、得点につながる学習へ切り替えていく。</p>
+    <div class="hero-meta">
+      <span class="pill">毎日の学習報告を継続</span>
+      <span class="pill">過去問で実力診断</span>
+      <span class="pill">日曜日は自宅外で学習</span>
+    </div>
+  </header>
+
+  <section class="grid">
+    <article class="card span-12">
+      <h2>今週の最重要方針</h2>
+      <div class="checklist">
+        <div class="check"><b>① 英語：時間内に解き切る力</b>読解内容の理解力は高い。読む箇所に濃淡をつけ、時間配分を改善する。</div>
+        <div class="check"><b>② 世界史：過去問から弱点を把握</b>スピードマスターと塾で借りている教材を併用し、過去問で不足箇所を特定する。</div>
+        <div class="check"><b>③ 生物：全範囲を最後まで進める</b>現在は第8章の途中。残る第8〜10章を進め、特に分量の多い第9・10章を見越して取り組む。</div>
+        <div class="check"><b>④ 日曜日：学習環境を変える</b>図書館など自宅外で勉強する。到着したら松村へ一言連絡する。</div>
+      </div>
+      <div class="callout">
+        <strong>判断基準：</strong>参考書を何周したかではなく、過去問で何点取れたか、時間内にどこまで解けたか、弱点を改善できたかで進捗を確認する。
+      </div>
+    </article>
+
+    <article class="card span-6">
+      <div class="subject"><h2>英語</h2><span class="tag">最優先</span></div>
+      <p><strong>現状：</strong>旧形式の共通テスト演習で93点。時間内には第5問まで進んだとのこと。内容理解はできている一方、読むスピードと時間配分が課題。</p>
+      <div class="task"><span class="dot"></span><div><strong>次回の過去問：土曜日</strong><small>現行に近い形式で再度演習し、得点・時間・未着手箇所を記録する。</small></div></div>
+      <div class="task"><span class="dot"></span><div><strong>解く順番を後ろから試す</strong><small>最後まで解き切るための選択肢として、後半の大問から着手する方法を試す。</small></div></div>
+      <div class="task"><span class="dot"></span><div><strong>大問ごとの目標時間を設定</strong><small>時間を超えたら一度先へ進む。全体を解き切ることを優先する。</small></div></div>
+      <div class="task"><span class="dot"></span><div><strong>読むスピードのトレーニング</strong><small>英文を読む際、すべてを同じ密度で読まず、段落の要旨・具体例・逆接などに注目して読む練習をする。</small></div></div>
+      <div class="callout teal">
+        <strong>教材候補：</strong>『速読英単語 上級編』。単語暗記に時間をかけすぎず、英文を読む練習を中心に活用する。ターゲット1900はまず現在の範囲を8〜9割程度定着させる。
+      </div>
+      <p class="muted">現在、週1回・約700語の英文読解を実施。今後は約1,000語の長文にも段階的に挑戦する。</p>
+    </article>
+
+    <article class="card span-6">
+      <div class="subject"><h2>世界史</h2><span class="tag">過去問で診断</span></div>
+      <p><strong>現状：</strong>塾で借りている教材に加え、『スピードマスター』も開始。本人は両方を並行し、スピードマスターを全範囲周回したい意向。</p>
+      <div class="task"><span class="dot"></span><div><strong>過去問：金曜日</strong><small>まず解いて、得点と分からなかった範囲を確認する。</small></div></div>
+      <div class="task"><span class="dot"></span><div><strong>スピードマスターを周回</strong><small>本人の希望どおり継続。現時点の見込みでは、1周目は約1週間以内。</small></div></div>
+      <div class="task"><span class="dot"></span><div><strong>塾で借りた教材で弱点を補強</strong><small>過去問で分からなかった部分・知識が曖昧だった部分を中心に確認する。</small></div></div>
+      <div class="callout amber">
+        <strong>注意点：</strong>参考書を周回すること自体が目的にならないようにする。過去問の得点・正答率を見て、学習方法と時間配分を調整する。
+      </div>
+    </article>
+
+    <article class="card span-4">
+      <h2>生物</h2>
+      <p><strong>現状：</strong>全10章中、第8章の途中。第9章・第10章は分量が多い。</p>
+      <ul>
+        <li>第8章を終わらせる</li>
+        <li>第9章・第10章を進める</li>
+        <li>範囲を終えたら過去問で確認する</li>
+      </ul>
+      <div class="callout teal">得意科目として得点源にする。進度だけでなく、問題を解ける状態かも確認する。</div>
+    </article>
+
+    <article class="card span-4">
+      <h2>数学</h2>
+      <p><strong>現状：</strong>塾の授業を中心に継続。期末テストまでにテキスト全範囲を終えるのは難しい見込み。</p>
+      <ul>
+        <li>塾の学習を継続する</li>
+        <li>数Ⅱ・Bの選択範囲を優先</li>
+        <li>授業で扱った内容を定着させる</li>
+      </ul>
+      <p class="muted">追加の自習課題・具体的な演習量は、塾の進捗を見て調整する。</p>
+    </article>
+
+    <article class="card span-4">
+      <h2>古文・その他</h2>
+      <p><strong>現状：</strong>古文単語は毎日継続。本人の興味もあり、模試で古文の得点が上がった実感もある。</p>
+      <ul>
+        <li>古文単語を継続する</li>
+        <li>情報など未確認科目の得点状況を把握する</li>
+        <li>共通テスト全科目の優先順位を整理する</li>
+      </ul>
+    </article>
+
+    <article class="card span-12">
+      <h2>曜日ごとの確認事項</h2>
+      <div class="timeline">
+        <div class="time">金曜日</div>
+        <div class="detail"><strong>世界史の過去問</strong><br><span class="muted">得点・間違えた分野・曖昧だった知識を記録する。</span></div>
+        <div class="time">土曜日</div>
+        <div class="detail"><strong>英語の過去問</strong><br><span class="muted">時間を計って解き、得点・大問ごとの所要時間・未着手箇所を確認する。</span></div>
+        <div class="time">日曜日</div>
+        <div class="detail"><strong>図書館など自宅外で学習</strong><br><span class="muted">家を出たら松村へ連絡。図書館が難しい場合は、別の場所も選択肢にする。</span></div>
+        <div class="time">毎日</div>
+        <div class="detail"><strong>学習報告を継続</strong><br><span class="muted">取り組んだ科目・内容・時間・困ったことを報告する。</span></div>
+      </div>
+    </article>
+
+    <article class="card span-12">
+      <h2>次回面談で確認すること</h2>
+      <div class="checklist">
+        <div class="check"><b>英語</b>過去問の得点、時間配分、読むスピードの変化</div>
+        <div class="check"><b>世界史</b>過去問の結果、スピードマスターの進捗、弱点分野</div>
+        <div class="check"><b>生物</b>第8〜10章の進捗と理解度</div>
+        <div class="check"><b>学習環境</b>日曜日に外で学習できたか、集中度・学習時間</div>
+      </div>
+      <div class="callout">
+        <strong>指導の軸：</strong>本人が考えた学習方法や興味を尊重しながら、入試本番の得点につながっているかを客観的に確認する。必要な修正は、結果を根拠に一緒に行う。
+      </div>
+    </article>
+  </section>
+  <div class="footer">東京外大LABO｜学習計画は演習結果・学校行事・体調に応じて随時調整</div>
+</main>
+</body>
+</html>
